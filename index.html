@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Demo/preview build: keep this off search engines so it never competes
+         with the real site. Remove this line when launching for real. -->
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <title>The Gouda Life Cheese &amp; Market | Artisan Cheese in Waupaca, WI</title>
+    <meta
+      name="description"
+      content="Waupaca's only cheese shop. Hand-cut artisan cheese, Wisconsin favorites, fine wine, craft spirits, and custom grazing tables on Main Street. Stop in for a sample."
+    />
+    <meta name="theme-color" content="#1c1408" />
+    <link rel="canonical" href="https://thegoudalifecheeseandmarket.com/" />
+
+    <!-- Preload the LCP hero image -->
+    <link rel="preload" as="image" href="/images/hero-stage.webp" fetchpriority="high" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="business.business" />
+    <meta property="og:title" content="The Gouda Life Cheese & Market | Waupaca, WI" />
+    <meta
+      property="og:description"
+      content="Hand-cut artisan cheese, fine wine, craft spirits, and custom grazing tables on Main Street in Waupaca."
+    />
+    <meta property="og:image" content="/images/board-branded.webp" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Structured data: LocalBusiness (GroceryStore) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "GroceryStore",
+        "name": "The Gouda Life Cheese & Market",
+        "description": "Waupaca's only cheese shop. Hand-cut artisan cheese, fine wine, craft spirits, custom grazing tables, and curated Wisconsin gifts on Main Street.",
+        "image": "https://thegoudalifecheeseandmarket.com/images/storefront.webp",
+        "url": "https://thegoudalifecheeseandmarket.com/",
+        "telephone": "+1-715-942-2312",
+        "email": "thegoudalife@icloud.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "112 N. Main St.",
+          "addressLocality": "Waupaca",
+          "addressRegion": "WI",
+          "postalCode": "54981",
+          "addressCountry": "US"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 44.3591,
+          "longitude": -89.0856
+        },
+        "areaServed": [
+          "Waupaca, WI", "Stevens Point, WI", "Iola, WI", "King, WI",
+          "Scandinavia, WI", "Manawa, WI", "Weyauwega, WI", "Amherst, WI"
+        ],
+        "sameAs": [
+          "https://www.facebook.com/profile.php?id=100092184018435",
+          "https://www.instagram.com/thegoudalifewaupaca/",
+          "https://www.yelp.com/biz/the-gouda-life-cheese-and-market-waupaca"
+        ],
+        "openingHoursSpecification": [
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday"], "opens": "10:00", "closes": "16:00" },
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Friday", "Saturday"], "opens": "10:00", "closes": "17:00" }
+        ],
+        "review": [
+          {
+            "@type": "Review",
+            "author": { "@type": "Person", "name": "Nicole Filiatrault" },
+            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+            "reviewBody": "A hidden gem in downtown Waupaca! Their cheese selection is absolutely top-notch and their charcuterie boards are truly next level."
+          },
+          {
+            "@type": "Review",
+            "author": { "@type": "Person", "name": "Patrick Verner" },
+            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+            "reviewBody": "Love this place. I visit as often as I can. The owner is super friendly, and I always end up chatting with her."
+          },
+          {
+            "@type": "Review",
+            "author": { "@type": "Person", "name": "Jellyshark" },
+            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+            "reviewBody": "Such a cute local shop with very sweet owners. The daily soups are also a must try! Highly recommend a stop."
+          }
+        ]
+      }
+    </script>
+
+    <!-- Structured data: FAQPage -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I sample cheese before I buy?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes, that's the whole point. Walk up to the counter, point at any wedge, and we'll cut you a piece to taste first. You're also welcome to enjoy a glass of wine while you browse." }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you build custom charcuterie boards and gift baskets?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Absolutely. Personal charcuterie boxes, full grazing tables, and custom Wisconsin gift baskets are some of our most-loved orders. Call ahead for larger spreads." }
+          },
+          {
+            "@type": "Question",
+            "name": "Where are you located, and when are you open?",
+            "acceptedAnswer": { "@type": "Answer", "text": "We're at 112 N. Main St. in downtown Waupaca. Open Tuesday–Thursday 10–4, Friday and Saturday 10–5, and closed Sunday and Monday. Holiday hours may vary." }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
