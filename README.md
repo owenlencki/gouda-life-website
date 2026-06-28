@@ -4,6 +4,14 @@ A fun, modern marketing site for **The Gouda Life Cheese & Market**, 112 N. Main
 Waupaca, WI. Built to replace the existing templated site with something warmer, faster,
 and more on-brand — featuring an interactive, clickable Gouda cheese character in the hero.
 
+## 🔗 Live demo
+
+**https://owenlencki.github.io/gouda-life-website/**
+
+Hosted free on GitHub Pages (no Netlify). The demo carries a `noindex` tag so it stays out
+of search results and never competes with the shop's real site — remove that line in
+`index.html` if/when this becomes the live site.
+
 ## Stack
 
 - **Vite + React 18 + TypeScript**
@@ -19,7 +27,13 @@ npm install
 npm run dev      # http://localhost:5173
 npm run build    # type-check + production build to /dist
 npm run preview  # preview the production build
+npm run deploy   # build + publish to GitHub Pages (gh-pages branch)
 ```
+
+After changing anything, run `npm run deploy` and the live link updates in ~30–60s.
+The site is served from the `/gouda-life-website/` subpath, so image URLs go through a
+small `asset()` helper in `src/content.ts` that respects Vite's `base` (configured in
+`vite.config.ts`).
 
 ## How it's organized
 
